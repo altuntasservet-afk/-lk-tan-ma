@@ -1,0 +1,8 @@
+{
+  "name": "Parlons — Fransızca İlk Tanışma Video Kürasyonu",
+  "description": "Sosyal medya ve dijital platformlardaki en iyi Fransızca ilk tanışma, kendini tanıtma ve günlük sohbet videolarını arayıp derleyen keşif ve öğrenme platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
